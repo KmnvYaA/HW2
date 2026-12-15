@@ -1,31 +1,62 @@
 .friendMessage {
-
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .friendImageAndText {
-
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
 }
 
 .friendImageAndText img {
-
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .friendText {
-
+    position: relative;
+    min-width: 0;
+    padding: 8px 14px;
+    background: #f3f5f8;
+    color: #000;
+    border-radius: 10px;
 }
 
-.friendText:after {
-
+.friendText::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10px;
+    width: 20px;
+    height: 10px;
+    background: inherit;
+    clip-path: polygon(50% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .friendName {
-
+    font-size: 18px;
+    font-weight: 600;
 }
 
 .friendMessageText {
-
+    margin: 4px 0 0;
+    font: inherit;
+    font-size: 16px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 .friendTime {
-
+    align-self: flex-start;
+    width: 48px;
+    margin-top: 6px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 600;
 }
